@@ -2,3 +2,5 @@
 
 Another line in our readme.md
 Author: James Donaghey
+
+Added some new UI features
